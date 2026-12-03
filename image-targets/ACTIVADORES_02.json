@@ -1,0 +1,27 @@
+{
+  "imagePath": "image-targets/ACTIVADORES_02_luminance.png",
+  "resources": {
+    "originalImage": "ACTIVADORES_02_original.png",
+    "croppedImage": "ACTIVADORES_02_cropped.png",
+    "thumbnailImage": "ACTIVADORES_02_thumbnail.png",
+    "luminanceImage": "ACTIVADORES_02_luminance.png"
+  },
+  "name": "ACTIVADORES_02",
+  "type": "PLANAR",
+  "metadata": null,
+  "moveable": false,
+  "physicalWidthInMeters": null,
+  "properties": {
+    "top": 240,
+    "left": 0,
+    "width": 1080,
+    "height": 1440,
+    "isRotated": true,
+    "originalWidth": 1080,
+    "originalHeight": 1920
+  },
+  "userMetadataIsJson": true,
+  "loadAutomatically": true,
+  "created": 1796295588068,
+  "updated": 1796295588068
+}
