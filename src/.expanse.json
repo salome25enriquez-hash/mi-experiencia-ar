@@ -68,58 +68,6 @@
         1
       ]
     },
-    "3b16e277-8185-490f-a772-fd164f9cd136": {
-      "components": {
-        "__inre_aparicion__": {
-          "id": "__inre_aparicion__",
-          "name": "inre-aparicion",
-          "parameters": {
-            "cubo": 0.664,
-            "demora": 0,
-            "esGltf": false,
-            "esTextura": true,
-            "esVideo": true
-          }
-        }
-      },
-      "geometry": {
-        "type": "plane",
-        "width": 1,
-        "height": 0.5625
-      },
-      "id": "3b16e277-8185-490f-a772-fd164f9cd136",
-      "material": {
-        "type": "video",
-        "color": "#ffffff",
-        "textureSrc": {
-          "type": "asset",
-          "asset": "assets/VIDEO_2.mp4"
-        }
-      },
-      "name": "VIDEO_2",
-      "order": 0.9099944904017497,
-      "parentId": "d94368c8-6c4f-4bf4-b00c-e4f429a7e19a",
-      "position": [
-        0,
-        1.3877787807814457e-17,
-        0.08100000000000002
-      ],
-      "rotation": [
-        0,
-        0,
-        0,
-        1.0000000000000002
-      ],
-      "scale": [
-        1,
-        1,
-        1
-      ],
-      "videoControls": {
-        "loop": true,
-        "paused": false
-      }
-    },
     "4b0e2dc1-7f38-4a15-997e-e1b4cbeb7826": {
       "components": {},
       "geometry": null,
@@ -227,34 +175,6 @@
         "loop": true,
         "paused": false
       }
-    },
-    "d94368c8-6c4f-4bf4-b00c-e4f429a7e19a": {
-      "components": {},
-      "geometry": null,
-      "id": "d94368c8-6c4f-4bf4-b00c-e4f429a7e19a",
-      "imageTarget": {
-        "name": "ACTIVADORES_02"
-      },
-      "material": null,
-      "name": "Marcador · ACTIVADORES_02",
-      "order": 5.5,
-      "parentId": "e6c1f387-40c9-43c5-b901-6502d4aaa464",
-      "position": [
-        0,
-        0,
-        0
-      ],
-      "rotation": [
-        0,
-        0,
-        0,
-        1
-      ],
-      "scale": [
-        1,
-        1,
-        1
-      ]
     }
   },
   "spaces": {
